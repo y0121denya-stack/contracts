@@ -5,7 +5,7 @@
 
 ## ファイル
 
-- `important-checks.html`：重要事項の確認ページの原稿（入会のしおり 2026.10版の「重要な会員規約」6項目＋「その他の大事なポイント」5項目）
+- `important-checks.html`：重要事項の確認ページの原稿（入会のしおり 2026.11版の「重要な会員規約」6項目＋「その他の大事なポイント」5項目）
 - `important-checks.pdf`：上の原稿から作った A4・1枚の PDF。各項目の左の □ に MF のチェックボックスを重ねる
 - `build-pdf.cjs`：原稿を直したときに PDF を作り直すスクリプト（`node e-contract/build-pdf.cjs`）
 
