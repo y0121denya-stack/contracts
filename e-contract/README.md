@@ -7,7 +7,8 @@
 
 - `important-checks.html`：重要事項の確認ページの原稿（入会のしおり 2026.12版の「重要な会員規約」6項目＋「その他の大事なポイント」5項目）
 - `important-checks.pdf`：上の原稿から作った A4・1枚の PDF。各項目の左の □ に MF のチェックボックスを重ねる
-- `build-pdf.cjs`：原稿を直したときに PDF を作り直すスクリプト（`node e-contract/build-pdf.cjs`）
+- `customer-info.html` / `customer-info.pdf`：電子契約用の「お客様情報」入力ページ（A4・1枚）。頭書は行が細く MF の入力ボックスが重なるため、お客様・緊急連絡先はこのページで入力してもらう。頭書の該当欄には「※記載は別紙「お客様情報」のとおり」と重ねて印字する
+- `build-pdf.cjs`：確認ページ・お客様情報ページの PDF を作り直すスクリプト（`node e-contract/build-pdf.cjs`）
 
 元の契約書（会員契約書・会員規約・キャンペーン個別契約書の Excel）としおり（Word）はリポジトリに入れない。原本は社内で管理する。
 
