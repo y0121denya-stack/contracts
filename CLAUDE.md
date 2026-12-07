@@ -39,5 +39,5 @@ member-guide/   ご入会のしおり関連（チェック用フォームの予�
 - お客様の個人情報（氏名・住所・連絡先・口座情報など）はリポジトリに入れない。サンプルはダミーデータにする。
 - 店舗の Wi-Fi パスワードなどの秘密情報もリポジトリに入れない。
 - 業種を推測で決めつけない。前提が不明なときは確認する。
-- しおりの最新版は「入会のしおり 2026.11版」（Word）。しおりの重要部分を変えたときは、`e-contract/important-checks.html` を直して PDF を作り直し（`node e-contract/build-pdf.cjs`）、予備案の `member-guide/gas/createGuideForm.gs` も合わせる。
+- しおりの最新版は「入会のしおり 2026.12版」（Word、`05.入会のしおり_2026.12.docx`）。しおりの重要部分を変えたときは、`e-contract/important-checks.html` を直して PDF を作り直し（`node e-contract/build-pdf.cjs`）、予備案の `member-guide/gas/createGuideForm.gs` も合わせる。
 - 元の契約書（Excel）・しおり（Word）はリポジトリに入れない。
